@@ -24,7 +24,7 @@ Woodpecker:
 steps:
   shellcheck:
     depends_on: []
-    image: kokuwaio/shellcheck:v0.11.0
+    image: kokuwaio/shellcheck:v0.12.0
     settings:
       shell: bash
       severity: error
@@ -40,7 +40,7 @@ shellcheck:
   needs: []
   stage: lint
   image:
-    name: kokuwaio/shellcheck:v0.11.0
+    name: kokuwaio/shellcheck:v0.12.0
     entrypoint: [""]
   script: [/usr/local/bin/entrypoint.sh]
   rules:
