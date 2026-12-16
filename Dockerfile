@@ -3,7 +3,7 @@
 # hadolint only uses default locations https://github.com/hadolint/hadolint/issues/977
 # hadolint global ignore=DL4006,SC3010
 
-FROM docker.io/library/bash:5.3.20@sha256:75f681267bacbddb23fa57d49ca35bb56aea4137a4e2ac52bb1439a6b1a116d2
+FROM docker.io/library/bash:5.3.20@sha256:19be94db5beda618369e797ec56427f7d18816324950dd11d85f3c5d535fed39
 SHELL ["/usr/local/bin/bash", "-u", "-e", "-o", "pipefail", "-c"]
 
 ARG TARGETARCH
