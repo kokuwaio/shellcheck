@@ -16,7 +16,7 @@ steps:
     when: [path: [.woodpecker/lint.yaml, Dockerfile]]
 
   just:
-    image: kokuwaio/just:1.59.0
+    image: kokuwaio/just:1.60.0
     depends_on: []
     when: [path: [.woodpecker/lint.yaml, .justfile]]
 
